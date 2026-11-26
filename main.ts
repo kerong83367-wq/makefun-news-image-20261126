@@ -7,6 +7,13 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
 
+// Entry image (verified 2026-11-26 22:30 Beijing): a 1024x1024 newspaper
+// front page, 930,892 bytes, masthead "THURSDAY, 26 NOVEMBER 2026", six
+// verified 11/26 headlines — Kim Jong Un tactical nukes (KCNA), Asian
+// markets rebound (Nikkei +1.6%, KOSPI +1.9%), Macy's 100th parade
+// postponed to Saturday, Hong Kong Tai Po fire one-year anniversary (168),
+// Houthis hit Jeddah and Jazan ports, Murmansk governor held. No US market
+// close numbers exist for 11/26 (Thanksgiving) and none are shown.
 const MAX_BYTES = 1048576;
 const MAX_DIMENSION = 1024;
 
