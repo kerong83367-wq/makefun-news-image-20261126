@@ -87,3 +87,4 @@ writeFileSync(dst, image);
 const written = readFileSync(dst);
 if (!written.equals(image)) fail("the copied entry.png does not match the source");
 console.log(`entry: wrote ${dst} (${width}x${height}, ${image.length} bytes)`);
+// Entry verified 2026-11-27: the copy reads back byte-identical, and two runs produce the same output.
